@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Martin Ivanov | Video Editor & Content Creator</title>
+<meta name="description" content="Martin Ivanov is a video editor and content creator who makes short-form edits, YouTube gaming videos and promo content. Open to remote work with creators, brands and teams.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--cream:#f6f0e6;--paper:#fffaf1;--plum:#2a1233;--plum2:#3d1c4a;--night:#140a1b;--ink:#1b1320;--coral:#ff5a3c;--lime:#c8f25b;--vio:#7b5cff;--sky:#7fd8ff;--muted:#6b5f72;--r:20px;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 1.02rem/1.65 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:"Bricolage Grotesque",Inter,system-ui,sans-serif;margin:0;line-height:1;letter-spacing:-.02em}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 1.25rem}
+section{padding:6.5rem 0;position:relative}
+.dark{background:var(--plum);color:var(--cream)}
+.cut{clip-path:polygon(0 3.5vw,100% 0,100% calc(100% - 3.5vw),0 100%);margin:-3.5vw 0;padding:9rem 0}
+.kicker{display:inline-block;font-weight:600;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;background:var(--lime);color:var(--ink);padding:.3rem .8rem;border-radius:99px;margin-bottom:1rem;transform:rotate(-2deg)}
+h2{font-size:clamp(2.2rem,6vw,4rem);font-weight:800;margin-bottom:1.2rem}
+h2 em{font-style:normal;color:var(--coral)}
+.dark h2 em{color:var(--lime)}
+.lead{max-width:60ch;color:var(--muted)}.dark .lead{color:#d9cbe0}
+a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.nav{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);z-index:50;display:flex;align-items:center;gap:.4rem;background:rgba(42,18,51,.94);backdrop-filter:blur(10px);border-radius:99px;padding:.35rem .4rem .35rem 1.1rem;max-width:calc(100% - 1.5rem);box-shadow:0 8px 30px rgba(27,19,32,.25)}
+.nav .logo{font:800 1rem "Bricolage Grotesque",sans-serif;color:var(--cream);text-decoration:none;margin-right:.8rem}
+.nav .logo b{color:var(--coral)}
+.nav a.l{color:#d9cbe0;text-decoration:none;font-size:.88rem;padding:.45rem .8rem;border-radius:99px;transition:background .25s,color .25s}
+.nav a.l:hover,.nav a.l.on{background:var(--cream);color:var(--ink)}
+.nav a.cta{background:var(--coral);color:#fff;text-decoration:none;font-weight:600;font-size:.88rem;padding:.5rem 1rem;border-radius:99px}
+.burger{display:none;background:none;border:0;color:var(--cream);font:inherit;padding:.4rem .8rem;cursor:pointer}
+.prog{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--coral),var(--lime),var(--vio));z-index:60}
+/* hero */
+.hero{min-height:100vh;display:flex;align-items:center;padding:7rem 0 7rem;overflow:hidden;background:radial-gradient(520px circle at var(--mx,70%) var(--my,30%),rgba(255,90,60,.28),transparent 60%),var(--cream)}
+.blob{position:absolute;border-radius:50%}
+.b1{width:380px;height:380px;background:var(--vio);right:-100px;top:90px;animation:fl 9s ease-in-out infinite}
+.b2{width:170px;height:170px;background:var(--lime);right:300px;bottom:70px;animation:fl 7s ease-in-out infinite reverse}
+@keyframes fl{50%{transform:translateY(-26px) rotate(8deg)}}
+.hero .wrap{position:relative;z-index:1}
+.hero h1{font-size:clamp(3.2rem,11vw,9rem);font-weight:800;text-transform:uppercase}
+.hero h1 span{display:block;overflow:hidden}
+.hero h1 span i{display:inline-block;font-style:normal;transform:translateY(105%);animation:up .9s cubic-bezier(.2,.8,.2,1) forwards;transition:color .3s}
+.hero h1 span:nth-child(2) i{animation-delay:.12s;color:var(--coral)}
+.hero h1 span:nth-child(3) i{animation-delay:.24s}
+.hero h1 span i:hover{color:var(--vio);transform:skewX(-8deg)}
+@keyframes up{to{transform:none}}
+.name{font:600 1.1rem "Bricolage Grotesque",sans-serif;margin-bottom:1.2rem}
+.hero p.i{max-width:54ch;font-size:1.15rem;margin:1.6rem 0 .6rem}
+.hero p.s{max-width:54ch;color:var(--muted)}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.8rem 0 0}
+.btn{display:inline-flex;align-items:center;gap:.5rem;font:600 1rem Inter,sans-serif;padding:.95rem 1.7rem;border-radius:99px;text-decoration:none;border:2px solid var(--ink);cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;color:inherit;background:none}
+.btn.p{background:var(--ink);color:var(--cream)}
+.btn.p:hover{transform:translate(-3px,-3px);box-shadow:5px 5px 0 var(--coral)}
+.btn.g:hover{background:var(--lime);transform:translate(-3px,-3px);box-shadow:5px 5px 0 var(--ink)}
+.sticker{position:absolute;right:6%;bottom:12%;z-index:2;width:130px;height:130px;border-radius:50%;background:var(--coral);color:#fff;display:grid;place-items:center;text-align:center;font:800 .95rem/1.1 "Bricolage Grotesque",sans-serif;text-transform:uppercase;border:0;cursor:pointer;transform:rotate(12deg);transition:transform .3s}
+.sticker:hover{transform:rotate(-8deg) scale(1.1)}
+.mq{background:var(--ink);color:var(--lime);overflow:hidden;white-space:nowrap;padding:.9rem 0;font:800 1.3rem "Bricolage Grotesque",sans-serif;text-transform:uppercase;transform:rotate(-1.2deg);margin:-3rem -1rem 0;position:relative;z-index:3}
+.mq div{display:inline-block;animation:mq 30s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+/* about */
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:start}
+.note{background:var(--paper);border:2px solid var(--ink);border-radius:var(--r);padding:1.5rem;box-shadow:6px 6px 0 var(--vio);transform:rotate(1.5deg)}
+.note h3{font-size:1.2rem;margin-bottom:.6rem}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;margin-top:2.5rem}
+.stat{border:2px solid var(--cream);border-radius:var(--r);padding:1.6rem;transition:transform .25s,background .25s}
+.stat:nth-child(2){border-color:var(--lime)}.stat:nth-child(3){border-color:var(--sky)}.stat:nth-child(4){border-color:var(--coral)}
+.stat:hover{transform:rotate(-1.5deg) translateY(-4px);background:var(--plum2)}
+.stat b{display:block;font:800 clamp(2.4rem,5vw,3.4rem) "Bricolage Grotesque",sans-serif;color:var(--lime);line-height:1}
+.stat span{color:#d9cbe0;font-size:.95rem}
+/* journey */
+.jr{background:var(--night);color:var(--cream)}
+.tlw{margin-top:2rem;background:#22102d;border-radius:var(--r);padding:1.2rem;position:relative;overflow-x:auto;border:2px solid #3d1c4a}
+.tlin{min-width:760px;position:relative;padding-top:1.4rem}
+.ruler{position:absolute;top:0;left:0;right:0;height:1.4rem;background:repeating-linear-gradient(90deg,#5b3d6b 0 1px,transparent 1px 40px);opacity:.7}
+.ms{display:flex;gap:6px;margin:.3rem 0 .5rem}
+.ms button{flex:var(--w);border:0;border-radius:10px;height:64px;font:700 .9rem "Bricolage Grotesque",sans-serif;color:var(--ink);cursor:pointer;text-align:left;padding:.5rem .8rem;transition:transform .25s,filter .25s,box-shadow .25s;background:var(--c);filter:saturate(.7) brightness(.85)}
+.ms button:hover{transform:translateY(-4px);filter:none}
+.ms button[aria-pressed=true]{filter:none;box-shadow:0 0 0 3px var(--cream),0 10px 24px rgba(0,0,0,.4);transform:translateY(-4px)}
+.ms small{display:block;font:500 .7rem Inter,sans-serif;opacity:.75}
+.trk{height:22px;border-radius:6px;margin:.35rem 0;background:#2f1a3d;background-image:repeating-linear-gradient(90deg,#4a2a5a 0 3px,transparent 3px 7px);background-size:100% 70%;background-position:center;background-repeat:no-repeat}
+.trk.b{background-image:repeating-linear-gradient(90deg,#3f4d2a 0 5px,transparent 5px 9px)}
+.phead{position:absolute;top:0;bottom:0;width:2px;background:var(--lime);left:0;transition:left .7s cubic-bezier(.6,.1,.2,1);pointer-events:none;z-index:2}
+.phead::before{content:"";position:absolute;top:0;left:-6px;border:7px solid transparent;border-top-color:var(--lime)}
+.panel{margin-top:1.4rem;display:grid;grid-template-columns:1fr auto;gap:1.5rem;align-items:center;background:var(--plum2);border-radius:var(--r);padding:1.6rem;min-height:170px}
+.panel h3{font-size:1.8rem;margin-bottom:.5rem;color:var(--lime)}
+.panel p{margin:0;color:#e6d9ec;max-width:56ch}
+.panel .btn{border-color:var(--lime);color:var(--lime)}.panel .btn:hover{background:var(--lime);color:var(--ink)}
+.pn{font:800 4.5rem "Bricolage Grotesque",sans-serif;color:#5b3d6b;line-height:1}
+.ctl{display:flex;gap:.7rem;margin-top:1.2rem;flex-wrap:wrap}
+.ctl .btn{border-color:var(--cream);color:var(--cream);padding:.6rem 1.2rem;font-size:.9rem}.ctl .btn:hover{background:var(--cream);color:var(--ink)}
+/* work */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0 2rem}
+.filters button{font:600 .9rem Inter,sans-serif;border:2px solid var(--ink);background:transparent;border-radius:99px;padding:.5rem 1.1rem;cursor:pointer;transition:background .2s}
+.filters button:hover{background:var(--lime)}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--cream)}
+.work{display:grid;grid-template-columns:repeat(6,1fr);gap:1.4rem}
+.pc{grid-column:span 3;background:var(--paper);border:2px solid var(--ink);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .25s;will-change:transform;animation:pop .5s both}
+@keyframes pop{from{opacity:0;transform:scale(.92)}}
+.pc.feat{grid-column:span 6;flex-direction:row}
+.pc:hover{box-shadow:8px 8px 0 var(--coral)}
+.pc[hidden]{display:none}
+.th{position:relative;border:0;padding:0;cursor:pointer;display:block;width:100%;aspect-ratio:16/9;background:linear-gradient(135deg,var(--plum),var(--coral));overflow:hidden}
+.feat .th{flex:1.2;aspect-ratio:auto;min-height:340px}
+.th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.pc:hover .th img{transform:scale(1.07)}
+.play{position:absolute;left:50%;top:50%;width:68px;height:68px;margin:-34px;border-radius:50%;background:var(--lime);display:grid;place-items:center;transition:transform .25s}
+.play::after{content:"";border:11px solid transparent;border-left:18px solid var(--ink);margin-left:6px}
+.pc:hover .play{transform:scale(1.2)}
+.badge{position:absolute;left:12px;top:12px;background:var(--ink);color:var(--cream);font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:.25rem .7rem;border-radius:99px}
+.pb{padding:1.3rem 1.4rem 1.4rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.pb h3{font-size:1.5rem}.feat .pb h3{font-size:2.3rem}
+.pb p{margin:0;color:var(--muted)}
+.more{align-self:flex-start;background:none;border:0;color:var(--coral);font:600 .92rem Inter,sans-serif;cursor:pointer;padding:0;margin-top:auto}
+.extra{display:none;font-size:.93rem;border-top:2px dashed var(--ink);padding-top:.7rem}
+.pc.open .extra{display:block}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;margin-top:2rem}
+.sv{background:var(--plum2);border:2px solid transparent;border-radius:var(--r);padding:1.4rem;text-align:left;color:var(--cream);font:inherit;cursor:pointer;transition:transform .25s,border-color .25s,background .25s}
+.sv:hover,.sv[aria-expanded=true]{border-color:var(--lime);transform:translateY(-5px) rotate(-1deg)}
+.sv h3{font-size:1.25rem;color:var(--lime);margin-bottom:.5rem}
+.sv p{margin:0;color:#e6d9ec;font-size:.93rem}
+.sv .d{display:none;margin-top:.7rem;padding-top:.7rem;border-top:1px dashed #6d4a7c;color:var(--sky);font-size:.92rem}
+.sv[aria-expanded=true] .d{display:block}
+/* skills */
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;padding:0;margin:1rem 0 0}
+.chips li{border:2px solid var(--ink);border-radius:99px;padding:.45rem 1.1rem;font-weight:500;transition:background .2s,transform .2s}
+.chips li:hover{background:var(--vio);color:#fff;transform:rotate(-2deg) scale(1.05)}
+.chips.sw li{background:var(--ink);color:var(--cream)}
+.chips.sw li:hover{background:var(--lime);color:var(--ink)}
+.also{margin-top:2.5rem;background:var(--lime);border:2px solid var(--ink);border-radius:var(--r);padding:1.2rem 1.5rem}
+.egg{position:absolute;right:1.4rem;bottom:1.2rem;width:26px;height:26px;border:0;background:none;font-size:1.1rem;opacity:.28;cursor:pointer;transition:opacity .3s,transform .4s;animation:fl 6s ease-in-out infinite}
+.egg:hover,.egg:focus-visible{opacity:1;transform:scale(1.6) rotate(20deg)}
+/* contact */
+.contact{background:var(--coral);color:var(--ink);text-align:center;overflow:hidden}
+.contact h2{font-size:clamp(2.4rem,8vw,6rem);text-transform:uppercase;margin-bottom:1.2rem}
+.contact h2 em{color:var(--plum)}
+.contact p{max-width:60ch;margin:0 auto 1.2rem}
+.avail{display:inline-flex;align-items:center;gap:.6rem;background:var(--ink);color:var(--cream);border-radius:99px;padding:.5rem 1.1rem;font-weight:600;font-size:.9rem;margin-bottom:1.6rem}
+.avail i{width:10px;height:10px;border-radius:50%;background:var(--lime);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(200,242,91,0)}0%{box-shadow:0 0 0 0 rgba(200,242,91,.8)}}
+.pick{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin:0 0 1.4rem}
+.pick button{font:600 .92rem Inter,sans-serif;border:2px solid var(--ink);background:transparent;border-radius:99px;padding:.5rem 1.1rem;cursor:pointer;transition:transform .2s}
+.pick button:hover{transform:rotate(-2deg)}
+.pick button[aria-pressed=true]{background:var(--ink);color:var(--lime)}
+.contact .btns{justify-content:center;margin:0 0 1.6rem}
+.contact .btn.p:hover{box-shadow:5px 5px 0 var(--lime)}
+.links{display:flex;justify-content:center;flex-wrap:wrap;gap:1.6rem;font-weight:600}
+footer{background:var(--ink);color:#bba7c6;text-align:center;padding:1.4rem;font-size:.88rem}
+/* dialogs */
+dialog{border:0;padding:0;background:transparent;width:min(960px,calc(100% - 1.5rem));max-height:94vh;overflow:visible;color:var(--cream)}
+dialog::backdrop{background:rgba(20,10,27,.9)}
+.mx{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:.6rem}
+.mx button,.mx a,.fb a{background:var(--lime);color:var(--ink);border:0;border-radius:99px;padding:.5rem 1.1rem;font:600 .9rem Inter,sans-serif;cursor:pointer;text-decoration:none}
+.vf{background:#000;border-radius:var(--r);overflow:hidden;aspect-ratio:16/9;border:3px solid var(--lime);display:grid}
+.vf.short{aspect-ratio:9/16;max-height:78vh;margin:0 auto}
+.vf iframe{width:100%;height:100%;border:0}
+.fb{text-align:center;margin-top:.7rem;font-size:.92rem;color:#d9cbe0}
+.vmsg{padding:2rem;text-align:center;align-self:center;color:var(--cream)}
+.eg{background:var(--paper);color:var(--ink);border:3px solid var(--ink);border-radius:var(--r);padding:2rem;box-shadow:8px 8px 0 var(--coral);max-width:520px;margin:0 auto}
+.eg h3{font-size:2rem;color:var(--coral);margin-bottom:.8rem}
+.eg button{margin-top:1rem;border:2px solid var(--ink);background:var(--lime);border-radius:99px;padding:.5rem 1.2rem;font:600 .9rem Inter,sans-serif;cursor:pointer}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.hero h1 span i{transform:none}}
+@media (max-width:820px){
+ .two,.panel{grid-template-columns:1fr}.pn{display:none}.pc,.pc.feat{grid-column:span 6;flex-direction:column}.feat .th{aspect-ratio:16/9;min-height:0}
+ .nav{left:.75rem;right:.75rem;transform:none;justify-content:space-between;flex-wrap:wrap;border-radius:26px;padding:.3rem .5rem .3rem 1.1rem}
+ .burger{display:block}.nav .links2{display:none;width:100%;flex-direction:column;padding:.4rem 0}.nav .links2.open{display:flex}
+ .nav a.l{padding:.7rem 1rem}.b1{width:240px;height:240px;right:-100px}.b2,.sticker{display:none}section{padding:4.5rem 0}.cut{padding:6rem 0}
+}
+@media (min-width:821px){.links2{display:flex;gap:.2rem;align-items:center}}
+</style>
+</head>
+<body>
+<div class="prog" id="prog"></div>
+<header class="nav">
+ <a class="logo" href="#home">martin<b>.</b>edits</a>
+ <button class="burger" id="bg" aria-expanded="false" aria-controls="lk">Menu</button>
+ <nav class="links2" id="lk" aria-label="Main">
+  <a class="l" href="#about">About</a><a class="l" href="#journey">Journey</a><a class="l" href="#work">Work</a><a class="l" href="#services">Services</a><a class="l" href="#skills">Skills</a><a class="cta" href="#contact">Say hello</a>
+ </nav>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="blob b1"></div><div class="blob b2"></div>
+ <button class="sticker" id="stk" aria-label="Shuffle the sticker text">Hi!<br>Click<br>me</button>
+ <div class="wrap">
+  <p class="name">Martin Ivanov · Ruse, Bulgaria</p>
+  <h1 aria-label="Video editor and content creator"><span><i>Video</i></span><span><i>Editor &amp;</i></span><span><i>Creator</i></span></h1>
+  <p class="i">I like making videos you don’t scroll past. Gaming edits, short-form clips, promo ideas: if it needs a good hook and a story, I’m in.</p>
+  <p class="s">I’m looking to team up with creators, brands and small teams who want their content to hit harder.</p>
+  <div class="btns"><a class="btn p" href="#work">Explore My Work →</a><a class="btn g" href="#contact">Get In Touch</a></div>
+ </div>
+</section>
+<div class="mq" aria-hidden="true"><div>Short-form edits ✦ YouTube gaming ✦ Clipping ✦ Promo ideas ✦ Hooks &amp; pacing ✦ Short-form edits ✦ YouTube gaming ✦ Clipping ✦ Promo ideas ✦ Hooks &amp; pacing ✦ Short-form edits ✦ YouTube gaming ✦ Clipping ✦ Promo ideas ✦ Hooks &amp; pacing ✦ Short-form edits ✦ YouTube gaming ✦ Clipping ✦ Promo ideas ✦ Hooks &amp; pacing ✦</div></div>
+
+<section id="about"><div class="wrap two rv">
+ <div>
+  <span class="kicker">About</span>
+  <h2>Hi, I’m Martin. I make things <em>worth watching.</em></h2>
+  <p>I ran my own YouTube channel about Roblox, a purely independent project where I did everything myself: the idea, the recording, the edit and the upload. Along the way I learned what makes people stay and what makes them swipe.</p>
+  <p>Life (and a PC that kept crashing) pulled me away from regular editing for a while. I’m back at it now, and I want to put that energy into helping other creators and teams with theirs.</p>
+  <p>I’m ready to start straight away and I’m happy to work with solo creators, agencies, businesses or content teams.</p>
+ </div>
+ <aside class="note"><h3>The short version</h3><p style="margin:0">Independent creator. Fluent in English and Bulgarian. Cuts in Premiere Pro, DaVinci Resolve and CapCut. Works remotely. Still hungry to learn, and honest about where I’m at.</p></aside>
+</div></section>
+
+<section class="dark cut" id="stats"><div class="wrap rv">
+ <span class="kicker">The numbers</span>
+ <h2>Small channel. <em>One big Short.</em></h2>
+ <div class="stats">
+  <div class="stat"><b data-to="1750" data-suf="+">0</b><span>subscribers who chose to stick around</span></div>
+  <div class="stat"><b data-to="400" data-suf="K+">0</b><span>views on my best-performing Short</span></div>
+  <div class="stat"><b>200–1K</b><span>views on a typical long-form video</span></div>
+  <div class="stat"><b style="font-size:2rem;padding:.55rem 0">Independent</b><span>every video built and published by me</span></div>
+ </div>
+</div></section>
+
+<section class="jr" id="journey"><div class="wrap rv">
+ <span class="kicker">The journey</span>
+ <h2>My story, <em>as a timeline.</em></h2>
+ <p class="lead" style="color:#d9cbe0">Click a clip, or hit play and watch the playhead take you through it.</p>
+ <div class="tlw"><div class="tlin" id="tlin">
+  <div class="ruler"></div>
+  <div class="ms" id="ms"></div>
+  <div class="trk"></div><div class="trk b"></div>
+  <div class="phead" id="phead"></div>
+ </div></div>
+ <div class="panel" aria-live="polite"><div><h3 id="pt"></h3><p id="pd"></p><div id="pa" style="margin-top:1rem"></div></div><div class="pn" id="pnum"></div></div>
+ <div class="ctl"><button class="btn" id="prev">← Back</button><button class="btn" id="play">▶ Play through</button><button class="btn" id="next">Next →</button></div>
+</div></section>
+
+<section id="work"><div class="wrap">
+ <div class="rv">
+  <span class="kicker">Featured work</span>
+  <h2>Press play. <em>Tell me what you think.</em></h2>
+  <p class="lead">A few videos from my own channel. Click any thumbnail to watch, or filter by format.</p>
+  <div class="filters" role="group" aria-label="Filter videos">
+   <button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="short">Short-form</button><button aria-pressed="false" data-f="gaming">Gaming</button><button aria-pressed="false" data-f="promo">Promo</button>
+  </div>
+ </div>
+ <div class="work" id="work-grid"></div>
+</div></section>
+
+<section class="dark cut" id="services"><div class="wrap rv">
+ <span class="kicker">What I can do</span>
+ <h2>Ways we could <em>work together.</em></h2>
+ <p class="lead">These are the areas I want to work in. Tap a card to see how I’d approach it.</p>
+ <div class="svc" id="svc"></div>
+</div></section>
+
+<section id="skills"><div class="wrap rv">
+ <span class="kicker">Toolkit</span>
+ <h2>What’s in my <em>kit.</em></h2>
+ <div class="two">
+  <div><h3>Skills</h3><ul class="chips"><li>Video editing</li><li>YouTube content</li><li>Short-form video</li><li>Gaming content</li><li>Social media trends</li><li>Audience engagement</li><li>Creative concepts</li><li>Storytelling</li><li>English &amp; Bulgarian</li></ul></div>
+  <div><h3>Software</h3><ul class="chips sw"><li>Adobe Premiere Pro</li><li>DaVinci Resolve</li><li>CapCut</li></ul></div>
+ </div>
+ <div class="also"><b>Also on the menu:</b> I love a good story, so I can help with video ideas, scripts, captions and descriptions, and shaping a story so it holds together.</div>
+ <button class="egg" id="egg" aria-label="A tiny hidden thing. Open it.">✦</button>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap rv">
+ <span class="avail"><i></i>Free to start now, once we’ve talked through the project</span>
+ <h2>Got an idea? <em>Let’s make it.</em></h2>
+ <p>Whether you’re a creator who needs an editor or a business that wants content people will actually watch, I’d love to hear what you’re working on. Pick what fits and I’ll prepare your email.</p>
+ <div class="pick" id="pick" role="group" aria-label="What do you need?"></div>
+ <div class="btns"><a class="btn p" id="mail" href="mailto:martindrivanov@gmail.com">Email Me</a><button class="btn g" id="cp">Copy email</button></div>
+ <div class="links"><a href="mailto:martindrivanov@gmail.com">martindrivanov@gmail.com</a><a href="https://www.youtube.com/@dexstroyed" target="_blank" rel="noopener noreferrer">YouTube</a><a id="li" href="#" target="_blank" rel="noopener noreferrer" hidden>LinkedIn</a></div>
+</div></section>
+</main>
+<footer>© <span id="yr"></span> Martin Ivanov · Psst, something small is hiding on this page.</footer>
+
+<dialog id="dlg" aria-label="Video player"><div class="mx"><a id="yt" href="#" target="_blank" rel="noopener noreferrer">Open on YouTube</a><button id="cl">Close ✕</button></div><div class="vf" id="vf"></div><p class="fb">Player not loading? <a id="yt2" href="#" target="_blank" rel="noopener noreferrer">Watch it on YouTube →</a></p></dialog>
+<dialog id="edlg" aria-label="Hidden message"><div class="eg"><h3>Oh, you found me! ✦</h3><p>Here’s a small story. Once I volunteered to create characters for someone’s game. No pay, no contract. I organised and contributed to the work simply because I enjoy helping people bring their creative projects to life.</p><p style="margin:0">It’s not a job on my CV, just a bit of who I am. Thanks for exploring this far.</p><button id="ecl">Nice, close it</button></div></dialog>
+
+<script>
+/* ===== EDIT HERE ===== */
+const LINKEDIN_URL = "";  // paste your LinkedIn URL; stays hidden while empty
+/* VIDEOS: id = text after v=, youtu.be/ or shorts/. filter: short | gaming | promo. short:true = vertical player.
+   Check which long video is the promo and which is the gaming one, and swap ids if needed. */
+const VIDEOS=[
+ {id:"gjWTZqfKK-A",short:true,feat:true,filter:"short",format:"YouTube Short",title:"The 400K Short",
+  desc:"This little Short ended up with roughly 400,000 views, the biggest hit on my channel. It’s a good snapshot of how I think about fast, punchy gaming content.",
+  more:"Quick hook, tight pacing, no filler. That’s the recipe I keep coming back to."},
+ {id:"CvoqY8-3WbU",short:false,filter:"promo",format:"Promo · Gaming",title:"Small Game, Big Neighbour",
+  desc:"Another creator asked me to help promote their game. So I built a small game in a similar style and set it beside a huge, well-known game from the same genre, to give people a reason to get curious.",
+  more:"It’s my favourite kind of idea: a different angle instead of a standard shout-out. I’m not claiming specific results here, just the thinking."},
+ {id:"wZqlPKSQPVY",short:false,filter:"gaming",format:"Long-form · Gaming",title:"Riding the Trend",
+  desc:"A straight-up gaming video about one of the games everyone was playing at the time. This is the sort of regular upload my channel was built on.",
+  more:"Nothing fancy, just a fun game and a clean edit. Long-form like this usually landed between 200 and 1,000 views."}
+];
+const SERVICES=[
+ ["Short-form edits","TikTok, Reels and YouTube Shorts.","Vertical, fast, captioned, and built around the first two seconds."],
+ ["YouTube videos","Gaming videos and regular uploads, start to finish.","From messy footage to a video that feels like you made it on purpose."],
+ ["Clipping","Finding the best moments in long videos, podcasts, streams and interviews.","I watch for the bit people would quote, then cut it so it stands alone."],
+ ["Social content","Content ideas, adapted for each platform.","One idea can live as a Short, a Reel and a post, each in its own shape."],
+ ["Promo content","Videos that introduce games, products, services and indie creators.","My favourite: finding the angle that makes a smaller project interesting."]
+];
+const MILES=[
+ {t:"Pressed record",c:"#ff5a3c",w:1.1,d:"I started a YouTube channel about Roblox, as my own creative project. No team, no brief, just me learning how to script, record, edit and publish."},
+ {t:"Finding my audience",c:"#c8f25b",w:1.5,d:"The channel grew to around 1,750 subscribers. Regular videos usually pulled 200 to 1,000 views, and I learned to read what people clicked on and what they dropped."},
+ {t:"The Short that took off",c:"#7fd8ff",w:1.1,d:"One YouTube Short reached roughly 400,000 views. I can’t promise lightning twice, but I learned a lot about hooks and pacing from it.",btn:"Watch it"},
+ {t:"The pause",c:"#b9a3ff",w:.9,d:"Recurring PC problems interrupted my editing and uploading. It was a break I didn’t choose."},
+ {t:"Back at the desk",c:"#ff9a4d",w:1.3,d:"I’m editing again and sharpening my skills in Premiere Pro, DaVinci Resolve and CapCut. Now I want to help other people with their content."}
+];
+/* ===== end of edit area ===== */
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],E=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+$("#work-grid").innerHTML=VIDEOS.filter(v=>v.id).map((v,i)=>`
+<article class="pc ${v.feat?"feat":""}" data-cat="${v.filter}">
+ <button class="th" data-i="${i}" aria-label="Play: ${E(v.title)}"><img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="badge">${E(v.format)}</span><span class="play"></span></button>
+ <div class="pb"><h3>${E(v.title)}</h3><p>${E(v.desc)}</p><div class="extra">${E(v.more)}</div><button class="more" aria-expanded="false">The thinking behind it +</button></div>
+</article>`).join("");
+$("#svc").innerHTML=SERVICES.map(s=>`<button class="sv" aria-expanded="false"><h3>${s[0]}</h3><p>${s[1]}</p><div class="d">${s[2]}</div></button>`).join("");
+/* video modal with availability check and fallback */
+async function openVideo(v){
+ const vf=$("#vf"),url="https://www.youtube.com/watch?v="+v.id;
+ vf.className="vf"+(v.short?" short":"");$("#yt").href=$("#yt2").href=url;
+ vf.innerHTML='<p class="vmsg">Loading…</p>';$("#dlg").showModal();
+ let bad=false;
+ try{const r=await fetch("https://www.youtube.com/oembed?format=json&url="+encodeURIComponent(url));if([401,403,404].includes(r.status))bad=true}catch(_){}
+ if(!$("#dlg").open)return;
+ vf.innerHTML=bad?`<p class="vmsg"><b>This video can’t be played here.</b><br>It may be private, removed, or have embedding switched off.<br><br><a href="${url}" target="_blank" rel="noopener noreferrer" style="color:var(--lime)">Open it on YouTube →</a></p>`
+ :`<iframe src="https://www.youtube.com/embed/${v.id}?autoplay=1&rel=0&playsinline=1" title="${E(v.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+}
+const closeV=()=>{$("#vf").innerHTML="";$("#dlg").close()};
+$("#cl").onclick=closeV;$("#dlg").addEventListener("click",e=>{if(e.target===$("#dlg"))closeV()});$("#dlg").addEventListener("cancel",()=>{$("#vf").innerHTML=""});
+const vis=VIDEOS.filter(v=>v.id);
+document.addEventListener("click",e=>{
+ const t=e.target.closest(".th");if(t)return openVideo(vis[t.dataset.i]);
+ const m=e.target.closest(".more");if(m){const o=m.closest(".pc").classList.toggle("open");m.setAttribute("aria-expanded",o);m.textContent=o?"Hide the thinking −":"The thinking behind it +";return}
+ const s=e.target.closest(".sv");if(s)s.setAttribute("aria-expanded",s.getAttribute("aria-expanded")!=="true");
+});
+$$(".filters button").forEach(b=>b.onclick=()=>{$$(".filters button").forEach(x=>x.setAttribute("aria-pressed",x===b));const f=b.dataset.f;$$("#work-grid .pc").forEach(c=>{c.hidden=!(f==="all"||c.dataset.cat===f);c.style.animation="none";c.offsetWidth;c.style.animation=""})});
+/* journey timeline */
+let cur=0,timer=null;
+$("#ms").innerHTML=MILES.map((m,i)=>`<button style="--c:${m.c};--w:${m.w}" data-i="${i}" aria-pressed="false"><small>Clip ${i+1}</small>${m.t}</button>`).join("");
+function go(i){
+ cur=(i+MILES.length)%MILES.length;const m=MILES[cur],bs=$$("#ms button");
+ bs.forEach((b,k)=>b.setAttribute("aria-pressed",k===cur));
+ const b=bs[cur],box=$("#tlin").getBoundingClientRect(),r=b.getBoundingClientRect();
+ $("#phead").style.left=(r.left-box.left+r.width/2)+"px";
+ $("#pt").textContent=m.t;$("#pd").textContent=m.d;$("#pnum").textContent="0"+(cur+1);
+ $("#pa").innerHTML=m.btn?`<button class="btn" id="wv">▶ ${m.btn}</button>`:"";
+ if(m.btn)$("#wv").onclick=()=>openVideo(vis[0]);
+}
+$("#ms").onclick=e=>{const b=e.target.closest("button");if(b){stopP();go(+b.dataset.i)}};
+$("#prev").onclick=()=>{stopP();go(cur-1)};$("#next").onclick=()=>{stopP();go(cur+1)};
+function stopP(){clearInterval(timer);timer=null;$("#play").textContent="▶ Play through"}
+$("#play").onclick=()=>{if(timer)return stopP();$("#play").textContent="❚❚ Pause";go(0);timer=setInterval(()=>{if(cur>=MILES.length-1)return stopP();go(cur+1)},reduce?3500:2600)};
+addEventListener("resize",()=>go(cur));go(0);
+/* hero sticker, cursor glow, tilt */
+const words=["Hi!<br>Click<br>me","Let’s<br>make<br>stuff","Cut.<br>Print.<br>Hire?","Nice<br>click!"];let wi=0;
+$("#stk").onclick=()=>{wi=(wi+1)%words.length;$("#stk").innerHTML=words[wi]};
+const hero=$(".hero");hero.addEventListener("pointermove",e=>{const r=hero.getBoundingClientRect();hero.style.setProperty("--mx",(e.clientX-r.left)+"px");hero.style.setProperty("--my",(e.clientY-r.top)+"px")});
+if(!reduce)$$(".pc").forEach(c=>{c.addEventListener("pointermove",e=>{if(e.pointerType!=="mouse")return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(900px) rotateY(${x*4}deg) rotateX(${-y*4}deg) translateY(-4px)`});c.addEventListener("pointerleave",()=>c.style.transform="")});
+/* contact picker */
+const NEED=["Short-form edits","YouTube videos","Clipping","Social content","Promo content","Something else"],sel=new Set();
+$("#pick").innerHTML=NEED.map(n=>`<button aria-pressed="false">${n}</button>`).join("");
+$("#pick").onclick=e=>{const b=e.target.closest("button");if(!b)return;const on=b.getAttribute("aria-pressed")!=="true";b.setAttribute("aria-pressed",on);on?sel.add(b.textContent):sel.delete(b.textContent);
+ const l=[...sel].join(", ");$("#mail").href="mailto:martindrivanov@gmail.com?subject="+encodeURIComponent("Project enquiry"+(l?": "+l:""))+"&body="+encodeURIComponent("Hi Martin,\n\nI’m interested in: "+(l||"[tell me more]")+"\n\nAbout my project:\n")};
+const cp=$("#cp");cp.onclick=async()=>{try{await navigator.clipboard.writeText("martindrivanov@gmail.com");cp.textContent="Copied ✓"}catch(_){cp.textContent="martindrivanov@gmail.com"}setTimeout(()=>cp.textContent="Copy email",2200)};
+/* easter egg */
+$("#egg").onclick=()=>$("#edlg").showModal();$("#ecl").onclick=()=>$("#edlg").close();$("#edlg").addEventListener("click",e=>{if(e.target===$("#edlg"))$("#edlg").close()});
+/* misc */
+const bg=$("#bg"),lk=$("#lk");bg.onclick=()=>{const o=lk.classList.toggle("open");bg.setAttribute("aria-expanded",o)};lk.onclick=e=>{if(e.target.tagName==="A"){lk.classList.remove("open");bg.setAttribute("aria-expanded","false")}};
+if(LINKEDIN_URL){const l=$("#li");l.href=LINKEDIN_URL;l.hidden=false}
+$("#yr").textContent=new Date().getFullYear();
+addEventListener("scroll",()=>{const h=document.documentElement;$("#prog").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"},{passive:true});
+function count(el){const to=+el.dataset.to,suf=el.dataset.suf||"";if(reduce)return;const t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1600),k=1-Math.pow(1-p,3);el.textContent=Math.round(to*k).toLocaleString("en-GB")+suf;if(p<1)requestAnimationFrame(f)})(t0)}
+$$("[data-to]").forEach(el=>el.textContent=(+el.dataset.to).toLocaleString("en-GB")+el.dataset.suf);
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");x.target.querySelectorAll("[data-to]").forEach(count);io.unobserve(x.target)}}),{threshold:.1});
+$$(".rv").forEach(el=>io.observe(el));
+const links=$$(".nav a.l"),so=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+x.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
+$$("section[id]").forEach(s=>so.observe(s));
+</script>
+</body>
+</html>
